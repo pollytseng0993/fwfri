@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>미래복지재정연구소 | Future Welfare &amp; Finance Research Institute</title>
+    <meta name="description" content="미래복지재정연구소는 해외 ODA 사업 자문·기획, 재정·지원예산 컨설팅, 공공·포용 AI 실무교육과 복지재정 정책 연구를 수행하는 공식 연구기관입니다.">
+    <meta property="og:title" content="미래복지재정연구소 | 해외 ODA · 재정 컨설팅 · 공공 AI 교육">
+    <meta property="og:description" content="35년 공직 예산·복지 실무와 ODA 전문성을 바탕으로 공공과 국제개발 현장의 실행 가능한 해법을 제시합니다.">
+    <meta property="og:image" content="./assets/images/oda-mongolia.jpg">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="./assets/symbol.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">본문으로 바로가기</a>
+
+    <!-- Persistent Accessibility Toolbar -->
+    <div id="accessibility-toolbar" class="accessibility-toolbar" role="region" aria-label="웹 접근성 설정" aria-hidden="true">
+        <div class="access-container">
+            <div class="access-group">
+                <span class="access-label">글자 크기</span>
+                <div class="access-buttons">
+                    <button type="button" id="access-font-small" class="access-btn" aria-label="글자 크기 축소">A-</button>
+                    <button type="button" id="access-font-normal" class="access-btn active" aria-label="글자 크기 기본">기본</button>
+                    <button type="button" id="access-font-large" class="access-btn" aria-label="글자 크기 확대">A+</button>
+                </div>
+            </div>
+            <div class="access-group">
+                <span class="access-label">화면 테마</span>
+                <div class="access-buttons">
+                    <button type="button" id="access-theme-normal" class="access-btn active">기본</button>
+                    <button type="button" id="access-theme-contrast" class="access-btn">고대비</button>
+                    <button type="button" id="access-theme-soothing" class="access-btn">저자극</button>
+                </div>
+            </div>
+            <div class="access-group">
+                <span class="access-label">쉬운 말 설명</span>
+                <button type="button" id="access-easy-lang" class="access-toggle-btn" aria-pressed="false">
+                    <span class="toggle-text">꺼짐</span>
+                </button>
+            </div>
+            <div class="access-group">
+                <span class="access-label">음성 안내</span>
+                <button type="button" id="access-tts" class="access-toggle-btn" aria-pressed="false">
+                    <span class="toggle-text">꺼짐</span>
+                </button>
+            </div>
+            <button type="button" id="access-close-btn" class="access-close-btn" aria-label="접근성 설정 바 닫기">닫기</button>
+        </div>
+    </div>
+
+    <!-- Header & 6-Page Navigation -->
+    <header id="site-header" class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="brand-link" aria-label="미래복지재정연구소 홈">
+                <img src="./assets/symbol.svg" alt="미래복지재정연구소 심벌" class="brand-symbol">
+                <span class="brand-text">
+                    <span class="brand-ko">미래복지재정연구소</span>
+                    <span class="brand-en">Future Welfare &amp; Finance Research Institute</span>
+                </span>
+            </a>
+
+            <nav id="main-nav" class="main-nav" aria-label="주 메뉴">
+                <a href="index.html" class="active" aria-current="page">홈</a>
+                <a href="about.html">연구소 소개</a>
+                <a href="programs.html">주요 사업</a>
+                <a href="research.html">정책 연구</a>
+                <a href="director.html">소장 소개</a>
+                <a href="contact.html">소식·문의</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="contact.html" class="btn btn-primary btn-sm">사업·컨설팅 문의</a>
+                <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="메뉴 열기" aria-expanded="false" aria-controls="main-nav">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- 1. Official Institutional Hero -->
+        <section class="home-hero">
+            <div class="container">
+                <div class="easy-lang-banner" role="note" aria-label="쉬운 말 요약">
+                    <span class="easy-badge">쉬운 설명</span>
+                    <p>미래복지재정연구소는 해외 국제개발협력(ODA), 기관 예산 컨설팅, 공공 AI 교육을 통해 복지재정을 튼튼하게 만드는 전문 연구기관입니다.</p>
+                </div>
+
+                <div class="hero-grid">
+                    <div class="hero-copy">
+                        <span class="hero-kicker"><span class="dot"></span>Future Welfare &amp; Finance Research Institute</span>
+                        <h1>
+                            국제개발(ODA)과 복지재정의<br>
+                            <span class="highlight">실행 가능한 기준</span>을 세웁니다
+                        </h1>
+                        <p class="hero-lead">
+                            미래복지재정연구소는 35년 지방재정·복지 행정 실무와 ODA<span class="easy-lang-inline">(개발도상국의 발전을 돕는 공적개발원조)</span> 현장 경험을 결합하여,
+                            해외 ODA 사업 기획·자문, 기관 재정·지원예산 컨설팅, 공공·포용 AI 실무교육을 수행하는 전문 연구·실행 기관입니다.
+                        </p>
+                        <div class="hero-cta-group">
+                            <a href="programs.html#oda" class="btn btn-primary btn-lg">해외 ODA 및 주요 사업 보기</a>
+                            <a href="contact.html" class="btn btn-outline btn-lg">사업·컨설팅 상담 요청</a>
+                        </div>
+
+                        <div class="hero-pillars-mini">
+                            <div class="pillar-mini">
+                                <strong>01. 해외 ODA 사업</strong>
+                                <span>타당성 조사 · 범분야 자문 · 초청연수</span>
+                            </div>
+                            <div class="pillar-mini">
+                                <strong>02. 재정·예산 컨설팅</strong>
+                                <span>지원사업 신청서 · 보조금 성과 진단</span>
+                            </div>
+                            <div class="pillar-mini">
+                                <strong>03. 공공·포용 AI 교육</strong>
+                                <span>기관 예산·AI 실무 · 장애인/시니어 교육</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="hero-visual-panel">
+                        <div class="hero-featured-photo" data-lightbox-src="./assets/images/oda-mongolia.jpg" data-lightbox-caption="2027 그린 ODA 몽골 사전 타당성 조사 현장 방문 (2025.11)">
+                            <img src="./assets/images/oda-mongolia.jpg" alt="2027 그린 ODA 몽골 사전 타당성 조사 현장">
+                            <span class="photo-caption-badge">2027 그린 ODA 몽골 사전 타당성 조사</span>
+                        </div>
+                        <div class="hero-panel-stats">
+                            <div class="hero-stat-box">
+                                <span class="num">ODA · 재정 · 복지</span>
+                                <span class="lbl">융합형 전문 연구 및 수행 역량</span>
+                            </div>
+                            <div class="hero-stat-box">
+                                <span class="num">35년 행정 실무</span>
+                                <span class="lbl">예산담당관·교육재정·복지과장 기반</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Core Business Spotlight (ODA Front & Center) -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="eyebrow">Core Business</span>
+                    <h2>지속 가능한 공공 혁신과 수익 구조를 여는 3대 핵심 사업</h2>
+                    <p>공공기관, 지자체, 국제개발 컨소시엄, 복지기관·협회의 실제 과제를 해결하는 맞춤형 연구·자문·교육 서비스를 제공합니다.</p>
+                </div>
+
+                <!-- ODA Feature Highlight -->
+                <div class="oda-spotlight reveal" style="margin-bottom: 32px;">
+                    <div>
+                        <span class="tag-pill accent" style="margin-bottom: 14px;">핵심 주력 사업 01 · Global ODA</span>
+                        <h3 style="font-size: 1.42rem; color: var(--navy-900); margin-bottom: 14px; line-height: 1.34; letter-spacing: -0.03em;">
+                            해외 ODA (공적개발원조) 기획·범분야 자문 및 국제협력
+                        </h3>
+                        <p style="color: var(--text-secondary); margin-bottom: 18px;">
+                            2027년 그린 ODA 몽골 사전 타당성 조사와 중앙아시아 외교 면담, ODA 범분야 전문가 활동 경험을 바탕으로
+                            개발도상국 기후·복지·지방재정 협력 프로젝트의 사전 기획, 타당성 검토, 범분야(장애·사회적 포용) 자문을 수행합니다.
+                        </p>
+                        <ul class="card-list">
+                            <li>그린·복지·지방행정 분야 ODA 사전 타당성 조사(F/S) 및 사업 제안서 자문</li>
+                            <li>ODA 범분야(장애 포용·취약계층 접근성·성평등) 전문 검토 및 성과지표 설계</li>
+                            <li>지자체·대학·민간 컨소시엄 공동 참여 및 개도국 공무원 역량강화 연수</li>
+                        </ul>
+                        <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+                            <a href="programs.html#oda" class="btn btn-primary">해외 ODA 사업 자세히 보기</a>
+                            <a href="contact.html?topic=해외%20ODA%20사업" class="btn btn-outline">ODA 협력·자문 문의</a>
+                        </div>
+                    </div>
+
+                    <div class="oda-photos-pair">
+                        <div class="oda-photo-card" data-lightbox-src="./assets/images/oda-kyrgyz.jpg" data-lightbox-caption="주한 키르기즈 공화국 대사 경기도 방문 및 국제협력 면담 (2025.07.22)">
+                            <img src="./assets/images/oda-kyrgyz.jpg" alt="주한 키르기즈 공화국 대사 방문 면담" loading="lazy">
+                            <div class="oda-photo-meta">
+                                <strong>주한 키르기즈 공화국 대사 면담</strong>
+                                <span>2025.07</span>
+                            </div>
+                        </div>
+                        <div class="oda-photo-card" data-lightbox-src="./assets/images/oda-mongolia.jpg" data-lightbox-caption="2027 그린 ODA 몽골 사전 타당성 조사 현장 방문 (2025.11)">
+                            <img src="./assets/images/oda-mongolia.jpg" alt="몽골 그린 ODA 사전 타당성 조사 현장" loading="lazy">
+                            <div class="oda-photo-meta">
+                                <strong>몽골 그린 ODA 사전 타당성 조사</strong>
+                                <span>2025.11</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3 Pillars Grid -->
+                <div class="grid-3 reveal">
+                    <article class="card card-featured">
+                        <span class="card-num">BUSINESS 01</span>
+                        <h3>해외 ODA 사업 자문·컨소시엄</h3>
+                        <p>기후·복지·지방행정 ODA 사업의 발굴부터 사전 타당성 조사, 범분야 자문, 연수 기획까지 현장 기반의 국제협력 파트너로 함께합니다.</p>
+                        <ul class="card-list">
+                            <li>ODA 사전 타당성 조사 및 기획 자문</li>
+                            <li>장애·포용·기후 범분야 전문 검토</li>
+                            <li>개도국 지방재정·복지행정 연수</li>
+                        </ul>
+                        <a href="programs.html#oda" class="card-link">상세 내용 보기 &rarr;</a>
+                    </article>
+
+                    <article class="card">
+                        <span class="card-num">BUSINESS 02</span>
+                        <h3>재정·지원예산 컨설팅</h3>
+                        <p>경기도 예산담당관실 10년과 교육재정전문관 5년의 실무 안목으로, 기관·단체의 공모사업 신청서와 예산 산출근거를 설득력 있게 구조화합니다.</p>
+                        <ul class="card-list">
+                            <li>정부·지자체 공모사업 신청서·예산안 진단</li>
+                            <li>지방보조금 운영·정산 및 성과지표 정비</li>
+                            <li>지자체·공공기관 연구용역 공동 수행</li>
+                        </ul>
+                        <a href="programs.html#consulting" class="card-link">상세 내용 보기 &rarr;</a>
+                    </article>
+
+                    <article class="card">
+                        <span class="card-num">BUSINESS 03</span>
+                        <h3>공공·포용 AI 및 예산 실무교육</h3>
+                        <p>공공기관·복지기관 담당자의 실무 역량을 높이는 예산·보조금 및 AI 문서·기획 교육과 장애인·시니어 포용 디지털 교육을 운영합니다.</p>
+                        <ul class="card-list">
+                            <li>공공기관 지방예산·보조금 실무 특강</li>
+                            <li>공공 행정·사업기획·예산 AI 실무 워크숍</li>
+                            <li>장애인·시니어 생활 AI 및 장애인식개선 강의</li>
+                        </ul>
+                        <a href="programs.html#education" class="card-link">상세 내용 보기 &rarr;</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Policy Research Preview -->
+        <section class="section section-subtle">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="eyebrow">Policy Research</span>
+                    <h2>현장 데이터와 행정 경험으로 축적하는 정책 연구</h2>
+                    <p>정관에 명시된 목적사업에 따라 복지재정의 건전성·투명성과 사회적 약자 포용, 글로벌 그린 ODA 연계를 체계적으로 연구합니다.</p>
+                </div>
+
+                <div class="grid-3 reveal">
+                    <article class="card">
+                        <span class="tag-pill" style="margin-bottom: 14px; width: fit-content;">지방재정 · 예산</span>
+                        <h3>지방재정조정제도 및 보조금 성과평가 연구</h3>
+                        <p>중앙-지방 재정조정 구조와 지방보조사업 성과관리 체계를 분석하여, 한정된 공공재원이 꼭 필요한 복지 현장에 도달하도록 제도 개선안을 도출합니다.</p>
+                        <a href="research.html" class="card-link">연구 분야 보기 &rarr;</a>
+                    </article>
+
+                    <article class="card">
+                        <span class="tag-pill warm" style="margin-bottom: 14px; width: fit-content;">복지 · 포용정책</span>
+                        <h3>인구구조 변화 대응 및 수요자 중심 복지 모델</h3>
+                        <p>저출생·고령사회와 소수장애 유형을 포괄하는 기본사회 복지재정 모델과 디지털 접근성 강화 방안을 현장 중심으로 연구합니다.</p>
+                        <a href="research.html" class="card-link">연구 분야 보기 &rarr;</a>
+                    </article>
+
+                    <article class="card">
+                        <span class="tag-pill accent" style="margin-bottom: 14px; width: fit-content;">글로벌 · 기후 ODA</span>
+                        <h3>그린 ODA 연계 복지·환경 거버넌스 연구</h3>
+                        <p>개발도상국 대상 친환경·기후대응 ODA 사업에 사회적 약자 포용과 지방행정 역량강화를 결합하는 통합 협력 모델을 개발합니다.</p>
+                        <a href="research.html" class="card-link">연구 분야 보기 &rarr;</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Director Leadership Summary (Placed after Institute Identity & Business) -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="eyebrow">Leadership</span>
+                    <h2>현장 행정과 재정 전문성을 이끄는 소장 소개</h2>
+                    <p>35년간 경기도청 예산담당관실, 교육재정전문관, 장애인복지과장을 역임하며 검증된 실무 역량이 미래복지재정연구소의 기반입니다.</p>
+                </div>
+
+                <div class="director-preview-card reveal">
+                    <div class="director-portrait-box">
+                        <img src="./assets/images/profile-1.jpg" alt="미래복지재정연구소 김영희 소장 공식 프로필" loading="lazy">
+                    </div>
+                    <div>
+                        <div class="director-badges">
+                            <span class="tag-pill">미래복지재정연구소 소장</span>
+                            <span class="tag-pill accent">ODA 범분야 전문가</span>
+                            <span class="tag-pill warm">녹조근정훈장 · 대통령 표창</span>
+                        </div>
+                        <h3 style="font-size: 1.65rem; color: var(--navy-900); margin-bottom: 12px;">
+                            김영희 소장 <span style="font-size: 0.96rem; font-weight: 500; color: var(--text-muted);">전 경기도 복지국 장애인복지과장 (지방서기관)</span>
+                        </h3>
+                        <p style="color: var(--text-secondary); line-height: 1.75;">
+                            1991년 공직에 입문해 경기도청 기획조정실 예산담당관실 10년, 교육재정전문관 5년, 복지국 장애인복지과장 3년 등
+                            35년간 예산과 복지의 현장을 지켜왔습니다. 이제 그 축적된 행정·재정·ODA 실무 전문성을 국내외 공공기관과 복지 현장의 실질적 성과로 연결합니다.
+                        </p>
+
+                        <div class="director-metrics">
+                            <div>
+                                <strong>35년 공직 경력</strong>
+                                <span>경기도 지방서기관 정년퇴직</span>
+                            </div>
+                            <div>
+                                <strong>17년 예산 전문교수</strong>
+                                <span>경기도 인재개발원·충남도청 출강</span>
+                            </div>
+                            <div>
+                                <strong>그린 ODA 실사</strong>
+                                <span>2025 몽골 타당성 조사 · 범분야 전문가</span>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+                            <a href="director.html" class="btn btn-primary">소장 약력 및 35년 기록 보기</a>
+                            <a href="about.html" class="btn btn-outline">연구소 설립 취지 보기</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Official Inquiry CTA -->
+        <section class="section-sm">
+            <div class="container">
+                <div class="cta-box reveal">
+                    <div>
+                        <h2>해외 ODA 협력, 재정 컨설팅, 기관 맞춤 교육이 필요하신가요?</h2>
+                        <p>기관의 과제와 일정을 알려주시면 미래복지재정연구소가 실행 가능한 제안으로 신속히 회신드립니다.</p>
+                    </div>
+                    <div class="cta-actions">
+                        <a href="contact.html" class="btn btn-accent btn-lg">공식 문의하기</a>
+                        <a href="programs.html" class="btn btn-outline-light btn-lg">사업 포트폴리오 보기</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Official Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand">
+                        <img src="./assets/symbol.svg" alt="미래복지재정연구소 심벌" class="brand-symbol">
+                        <span class="brand-text">
+                            <span class="brand-ko">미래복지재정연구소</span>
+                            <span class="brand-en">Future Welfare &amp; Finance Research Institute</span>
+                        </span>
+                    </div>
+                    <p class="footer-desc">
+                        국가 및 지방자치단체의 복지재정 건전성과 공공복지 효율성을 높이고,
+                        해외 ODA·재정 컨설팅·포용적 AI 교육을 통해 지속 가능한 공공 가치를 실현합니다.
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>바로가기</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">홈</a></li>
+                        <li><a href="about.html">연구소 소개</a></li>
+                        <li><a href="programs.html">주요 사업</a></li>
+                        <li><a href="research.html">정책 연구</a></li>
+                        <li><a href="director.html">소장 소개</a></li>
+                        <li><a href="contact.html">소식·문의</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col footer-contact">
+                    <h4>공식 연락처 및 소재지</h4>
+                    <p><strong>대표자:</strong> 김영희 소장</p>
+                    <p><strong>주소:</strong> 경기도 수원시 팔달구 행궁로 92, 남문타워 604호</p>
+                    <p><strong>이메일:</strong> <a href="mailto:ggkyh6670@gmail.com" style="color: var(--aqua-400); text-decoration: underline;">ggkyh6670@gmail.com</a></p>
+                    <p style="font-size: 0.82rem; color: #94A3B8;">* 모든 사업·교육·연구 문의는 공식 이메일 또는 문의 페이지를 이용해 주세요.</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>&copy; 2026 미래복지재정연구소 (FWFRI). All rights reserved.</span>
+                <span>경기도 수원시 팔달구 행궁로 92, 남문타워 604호</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Image Lightbox Modal -->
+    <div id="img-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-label="이미지 크게 보기">
+        <div class="modal-dialog">
+            <button type="button" id="img-modal-close" class="modal-close" aria-label="닫기">&times;</button>
+            <div class="modal-img-wrap">
+                <img src="" id="modal-image" alt="확대 사진">
+            </div>
+            <div class="modal-footer-bar">
+                <p id="modal-img-caption"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Accessibility Trigger -->
+    <button type="button" id="accessibility-float-btn" class="accessibility-float-btn" aria-label="웹 접근성 설정 열기" aria-expanded="false">
+        <span>접근성 편의 설정</span>
+    </button>
+
+    <script src="./js/main.js"></script>
+</body>
+</html>

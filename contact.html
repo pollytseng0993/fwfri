@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>소식·문의 | 미래복지재정연구소</title>
+    <meta name="description" content="미래복지재정연구소 해외 ODA 자문, 재정·지원예산 컨설팅, 공공 AI·예산 실무교육 공식 문의 및 유튜브 아카이브입니다.">
+    <link rel="icon" href="./assets/symbol.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">본문으로 바로가기</a>
+
+    <!-- Persistent Accessibility Toolbar -->
+    <div id="accessibility-toolbar" class="accessibility-toolbar" role="region" aria-label="웹 접근성 설정" aria-hidden="true">
+        <div class="access-container">
+            <div class="access-group">
+                <span class="access-label">글자 크기</span>
+                <div class="access-buttons">
+                    <button type="button" id="access-font-small" class="access-btn" aria-label="글자 크기 축소">A-</button>
+                    <button type="button" id="access-font-normal" class="access-btn active" aria-label="글자 크기 기본">기본</button>
+                    <button type="button" id="access-font-large" class="access-btn" aria-label="글자 크기 확대">A+</button>
+                </div>
+            </div>
+            <div class="access-group">
+                <span class="access-label">화면 테마</span>
+                <div class="access-buttons">
+                    <button type="button" id="access-theme-normal" class="access-btn active">기본</button>
+                    <button type="button" id="access-theme-contrast" class="access-btn">고대비</button>
+                    <button type="button" id="access-theme-soothing" class="access-btn">저자극</button>
+                </div>
+            </div>
+            <div class="access-group">
+                <span class="access-label">쉬운 말 설명</span>
+                <button type="button" id="access-easy-lang" class="access-toggle-btn" aria-pressed="false">
+                    <span class="toggle-text">꺼짐</span>
+                </button>
+            </div>
+            <div class="access-group">
+                <span class="access-label">음성 안내</span>
+                <button type="button" id="access-tts" class="access-toggle-btn" aria-pressed="false">
+                    <span class="toggle-text">꺼짐</span>
+                </button>
+            </div>
+            <button type="button" id="access-close-btn" class="access-close-btn" aria-label="접근성 설정 바 닫기">닫기</button>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header id="site-header" class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="brand-link" aria-label="미래복지재정연구소 홈">
+                <img src="./assets/symbol.svg" alt="미래복지재정연구소 심벌" class="brand-symbol">
+                <span class="brand-text">
+                    <span class="brand-ko">미래복지재정연구소</span>
+                    <span class="brand-en">Future Welfare &amp; Finance Research Institute</span>
+                </span>
+            </a>
+
+            <nav id="main-nav" class="main-nav" aria-label="주 메뉴">
+                <a href="index.html">홈</a>
+                <a href="about.html">연구소 소개</a>
+                <a href="programs.html">주요 사업</a>
+                <a href="research.html">정책 연구</a>
+                <a href="director.html">소장 소개</a>
+                <a href="contact.html" class="active" aria-current="page">소식·문의</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="contact.html" class="btn btn-primary btn-sm">사업·컨설팅 문의</a>
+                <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="메뉴 열기" aria-expanded="false" aria-controls="main-nav">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- Page Banner -->
+        <section class="page-banner">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="현재 위치">
+                    <a href="index.html">홈</a>
+                    <span>/</span>
+                    <span class="current">소식·문의</span>
+                </nav>
+                <h1>소식 · 공식 문의</h1>
+                <p>해외 ODA 사업 협력, 재정·지원예산 컨설팅, 공공 AI·예산 실무교육 문의와 연구소·소장 관련 영상 아카이브를 안내합니다.</p>
+            </div>
+        </section>
+
+        <!-- 1. Official Inquiry Section -->
+        <section id="inquiry" class="section">
+            <div class="container">
+                <div class="easy-lang-banner" role="note" aria-label="쉬운 말 요약">
+                    <span class="easy-badge">쉬운 설명</span>
+                    <p>해외 ODA 협력, 기관 예산 상담, 교육 출강을 요청할 수 있는 곳입니다. 아래 양식을 작성해 이메일로 보내시거나 내용을 복사해 ggkyh6670@gmail.com으로 보내 주세요.</p>
+                </div>
+
+                <div class="contact-layout reveal">
+                    <!-- Left Official Contact Info -->
+                    <div class="contact-info-card">
+                        <span class="eyebrow" style="color: var(--aqua-400);">Official Contact</span>
+                        <h2>공식 사업·협력 창구</h2>
+                        <p>공공기관, 지자체, 복지기관, 협회, 대학·민간 컨소시엄의 모든 사업 제안을 환영합니다.</p>
+
+                        <ul class="contact-meta-list">
+                            <li>
+                                <span class="meta-label">기관명</span>
+                                <span class="meta-value">미래복지재정연구소 (FWFRI)</span>
+                            </li>
+                            <li>
+                                <span class="meta-label">소재지</span>
+                                <span class="meta-value">경기도 수원시 팔달구 행궁로 92, 남문타워 604호</span>
+                            </li>
+                            <li>
+                                <span class="meta-label">공식 이메일</span>
+                                <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 4px;">
+                                    <a href="mailto:ggkyh6670@gmail.com" class="meta-value" style="color: var(--aqua-400); text-decoration: underline;">ggkyh6670@gmail.com</a>
+                                    <button type="button" id="copy-email-btn" class="btn btn-outline-light btn-sm" style="padding: 4px 10px; font-size: 0.78rem;">이메일 복사</button>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="meta-label">상담 가능 분야</span>
+                                <span class="meta-value" style="font-size: 0.9rem; color: #E2E8F0; line-height: 1.7;">
+                                    · 해외 ODA 사전 타당성 조사·범분야 자문·컨소시엄<br>
+                                    · 공모·지원예산 신청서 작성 및 재정 운영 컨설팅<br>
+                                    · 공공 AI·지방예산·보조금 실무교육 및 특강 출강<br>
+                                    · 복지재정·인구·장애 정책 연구 용역 및 기관 협력
+                                </span>
+                            </li>
+                        </ul>
+
+                        <p style="font-size: 0.82rem; color: #94A3B8; line-height: 1.6;">
+                            * 원활한 기록 관리와 정확한 검토를 위해 전화번호는 비공개로 운영하며, 공식 이메일 접수 건에 대해 순차 회신합니다.
+                        </p>
+                    </div>
+
+                    <!-- Right Inquiry Form -->
+                    <div class="contact-form-card">
+                        <h2 style="font-size: 1.45rem; color: var(--navy-900); margin-bottom: 8px;">사업·컨설팅·교육 문의 작성</h2>
+                        <p style="font-size: 0.92rem; color: var(--text-muted); margin-bottom: 24px;">
+                            아래 항목을 입력한 뒤 <strong>이메일로 바로 보내기</strong>를 누르시거나, 웹메일(네이버·지메일 등)을 이용하시는 경우 <strong>문의 내용 복사</strong> 후 <code style="color: var(--blue-700);">ggkyh6670@gmail.com</code>으로 발송해 주세요.
+                        </p>
+
+                        <form id="official-inquiry-form">
+                            <div class="form-row-2">
+                                <div class="form-field">
+                                    <label for="inquiry-org">기관 / 단체명 *</label>
+                                    <input type="text" id="inquiry-org" required placeholder="예: OO시청 / OO복지관 / OO컨소시엄" maxlength="100">
+                                </div>
+                                <div class="form-field">
+                                    <label for="inquiry-name">담당자 성함 *</label>
+                                    <input type="text" id="inquiry-name" required placeholder="성함 및 직책" maxlength="60">
+                                </div>
+                            </div>
+
+                            <div class="form-row-2">
+                                <div class="form-field">
+                                    <label for="inquiry-email">회신 받으실 이메일 *</label>
+                                    <input type="email" id="inquiry-email" required placeholder="example@organization.or.kr" maxlength="120">
+                                </div>
+                                <div class="form-field">
+                                    <label for="inquiry-topic">문의 분야 *</label>
+                                    <select id="inquiry-topic" required>
+                                        <option value="해외 ODA 사업 자문·컨소시엄">해외 ODA 사업 자문·컨소시엄</option>
+                                        <option value="재정·지원예산 컨설팅">재정·지원예산 컨설팅</option>
+                                        <option value="공공·AI·예산 실무교육">공공·AI·예산 실무교육 / 출강</option>
+                                        <option value="연구 용역·기관 협력">정책 연구 용역·기관 협력</option>
+                                        <option value="기타 공식 문의">기타 공식 문의</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="inquiry-schedule">희망 시기 및 대상 (선택)</label>
+                                <input type="text" id="inquiry-schedule" placeholder="예: 2027년 상반기 / 실무 담당자 20명 대상" maxlength="150">
+                            </div>
+
+                            <div class="form-field">
+                                <label for="inquiry-message">해결하고 싶은 과제 및 문의 내용 *</label>
+                                <textarea id="inquiry-message" rows="5" required placeholder="추진 중이신 ODA 사업, 공모 지원사업, 교육·자문 필요 사항을 간략히 적어주세요. (주민등록번호 등 민감한 개인정보나 비공개 내부자료는 입력하지 말아 주세요.)" maxlength="2000"></textarea>
+                            </div>
+
+                            <label class="form-check">
+                                <input type="checkbox" required>
+                                <span>입력 내용은 별도 외부 서버에 자동 저장되지 않으며, 사용자가 선택한 이메일 발송·복사·파일 저장 목적으로만 사용됨을 확인했습니다.</span>
+                            </label>
+
+                            <div class="form-actions">
+                                <button type="submit" class="btn btn-primary">이메일 앱으로 보내기</button>
+                                <button type="button" id="copy-inquiry-btn" class="btn btn-outline">문의 내용 복사</button>
+                                <button type="button" id="download-inquiry-btn" class="btn btn-outline">문의서 파일(.txt) 저장</button>
+                            </div>
+
+                            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Media & YouTube Archive -->
+        <section id="media" class="section section-subtle">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="eyebrow">Media &amp; Video Archive</span>
+                    <h2>미디어 · 공식 영상 아카이브</h2>
+                    <p>김영희 소장의 현장 행정 기록과 이야기를 담은 유튜브 채널 ‘소설같은 영희이야기야^^’ 주요 영상을 확인하실 수 있습니다.</p>
+                </div>
+
+                <div class="grid-2 reveal">
+                    <article class="video-card" data-youtube-id="TgBaQyeIQmk" data-video-title="230220 소설같은 영희이야기야^^ (함께 누리는 기회의 경기도)">
+                        <div class="video-thumb">
+                            <img src="https://img.youtube.com/vi/TgBaQyeIQmk/hqdefault.jpg" alt="유튜브 영상 썸네일 - 함께 누리는 기회의 경기도" loading="lazy">
+                            <div class="play-badge">
+                                <span class="play-circle" aria-hidden="true">&#9654;</span>
+                            </div>
+                        </div>
+                        <div class="video-body">
+                            <span class="video-date">2023-02-20 · YouTube</span>
+                            <h3>230220 소설같은 영희이야기야^^ (함께 누리는 기회의 경기도)</h3>
+                            <p>경기도 장애인복지과장 재임 시기, 현장 중심 복지행정과 소통의 발자취를 담은 다큐멘터리 영상입니다.</p>
+                        </div>
+                    </article>
+
+                    <article class="video-card" data-youtube-id="nPU8V0vq9QQ" data-video-title="0130 소설같은 영희이야기야^^">
+                        <div class="video-thumb">
+                            <img src="https://img.youtube.com/vi/nPU8V0vq9QQ/hqdefault.jpg" alt="유튜브 영상 썸네일 - 소설같은 영희이야기야" loading="lazy">
+                            <div class="play-badge">
+                                <span class="play-circle" aria-hidden="true">&#9654;</span>
+                            </div>
+                        </div>
+                        <div class="video-body">
+                            <span class="video-date">2023-01-30 · YouTube</span>
+                            <h3>0130 소설같은 영희이야기야^^</h3>
+                            <p>35년 공직 생활의 역정과 현장 중심 예산·복지 전문가로서 걸어온 길을 진솔하게 담은 이야기입니다.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand">
+                        <img src="./assets/symbol.svg" alt="미래복지재정연구소 심벌" class="brand-symbol">
+                        <span class="brand-text">
+                            <span class="brand-ko">미래복지재정연구소</span>
+                            <span class="brand-en">Future Welfare &amp; Finance Research Institute</span>
+                        </span>
+                    </div>
+                    <p class="footer-desc">
+                        국가 및 지방자치단체의 복지재정 건전성과 공공복지 효율성을 높이고,
+                        해외 ODA·재정 컨설팅·포용적 AI 교육을 통해 지속 가능한 공공 가치를 실현합니다.
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>바로가기</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">홈</a></li>
+                        <li><a href="about.html">연구소 소개</a></li>
+                        <li><a href="programs.html">주요 사업</a></li>
+                        <li><a href="research.html">정책 연구</a></li>
+                        <li><a href="director.html">소장 소개</a></li>
+                        <li><a href="contact.html">소식·문의</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col footer-contact">
+                    <h4>공식 연락처 및 소재지</h4>
+                    <p><strong>대표자:</strong> 김영희 소장</p>
+                    <p><strong>주소:</strong> 경기도 수원시 팔달구 행궁로 92, 남문타워 604호</p>
+                    <p><strong>이메일:</strong> <a href="mailto:ggkyh6670@gmail.com" style="color: var(--aqua-400); text-decoration: underline;">ggkyh6670@gmail.com</a></p>
+                    <p style="font-size: 0.82rem; color: #94A3B8;">* 모든 사업·교육·연구 문의는 공식 이메일 또는 문의 페이지를 이용해 주세요.</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>&copy; 2026 미래복지재정연구소 (FWFRI). All rights reserved.</span>
+                <span>경기도 수원시 팔달구 행궁로 92, 남문타워 604호</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- YouTube Video Modal -->
+    <div id="video-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-label="영상 재생">
+        <div class="modal-dialog">
+            <button type="button" id="video-modal-close" class="modal-close" aria-label="닫기">&times;</button>
+            <div class="modal-video-wrap" id="youtube-player-container"></div>
+            <div class="modal-footer-bar">
+                <p id="modal-video-title"></p>
+                <a id="modal-youtube-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">YouTube에서 직접 보기</a>
+            </div>
+        </div>
+    </div>
+
+    <button type="button" id="accessibility-float-btn" class="accessibility-float-btn" aria-label="웹 접근성 설정 열기" aria-expanded="false">
+        <span>접근성 편의 설정</span>
+    </button>
+
+    <script src="./js/main.js"></script>
+</body>
+</html>

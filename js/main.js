@@ -259,30 +259,37 @@ document.addEventListener('DOMContentLoaded', () => {
     applyTTS(state.tts, false);
 
     // ======================================================================
-    // 4. Story Sliders (director.html)
+    // 4. Story Sliders & Home Hero ODA Slider
     // ======================================================================
-    document.querySelectorAll('.story-slider').forEach(slider => {
-        const slides = slider.querySelectorAll('.story-slide');
+    document.querySelectorAll('.story-slider, .hero-oda-slider').forEach(slider => {
+        const slides = slider.querySelectorAll('.story-slide, .hero-slide');
         const dots = slider.querySelectorAll('.slider-dot');
         const prev = slider.querySelector('.slider-nav-btn.prev');
         const next = slider.querySelector('.slider-nav-btn.next');
         if (slides.length <= 1) return;
 
+        const intervalMs = slider.classList.contains('hero-oda-slider') ? 4500 : 5000;
         let idx = 0;
         let timer = null;
 
         const goTo = (nextIdx) => {
             slides[idx].classList.remove('active');
-            if (dots[idx]) dots[idx].classList.remove('active');
+            if (dots[idx]) {
+                dots[idx].classList.remove('active');
+                dots[idx].setAttribute('aria-selected', 'false');
+            }
             idx = (nextIdx + slides.length) % slides.length;
             slides[idx].classList.add('active');
-            if (dots[idx]) dots[idx].classList.add('active');
+            if (dots[idx]) {
+                dots[idx].classList.add('active');
+                dots[idx].setAttribute('aria-selected', 'true');
+            }
         };
 
         const startAuto = () => {
             if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
             stopAuto();
-            timer = setInterval(() => goTo(idx + 1), 5000);
+            timer = setInterval(() => goTo(idx + 1), intervalMs);
         };
 
         const stopAuto = () => {

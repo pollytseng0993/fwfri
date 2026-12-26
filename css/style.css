@@ -1151,6 +1151,27 @@ section[id] {
     gap: 16px;
 }
 
+.oda-photos-grid-4 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+}
+
+.oda-photos-grid-4 .oda-photo-card img {
+    height: 168px;
+}
+
+.oda-photos-grid-4 .oda-photo-meta {
+    padding: 9px 12px;
+    font-size: 0.8rem;
+}
+
+@media (max-width: 640px) {
+    .oda-photos-grid-4 {
+        grid-template-columns: 1fr;
+    }
+}
+
 .oda-photo-card {
     position: relative;
     border-radius: var(--radius-md);
